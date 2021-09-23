@@ -44,7 +44,7 @@
    T     [getListenerPosition]() ();
     - Give the listener position, x, y, z.
 
-   T     [getListenerForwad]() ();
+   T     [getListenerForward]() ();
     - Give the listener Forward(Orientation), x, y, z.
 
    void  [setDefaultMaxDistance]() (float maxDistance);
