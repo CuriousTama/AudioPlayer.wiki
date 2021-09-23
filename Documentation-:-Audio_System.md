@@ -89,7 +89,7 @@ void [updateBuffersLife]() ();
 void [play]() (class Sound& sound);
     - Add and play a new channel of a sound.
 
-std::map<std::string, std::vector<class std::unique_ptr<class Channel>>>& [getActiveChannels]() ();
+std::map<std::string, std::vector<class std::unique_ptr< class Channel>>>& [getActiveChannels]() ();
     - Get all actives channels.
 
 std::mutex& [channelList_mutex]() ();
