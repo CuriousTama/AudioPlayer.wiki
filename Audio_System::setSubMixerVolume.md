@@ -13,7 +13,8 @@ void setSubMixerVolume(std::string MixerName, float volume);
 
 ### Notes
   The name given is automatically set to lowercase.  
-  The volume is clamped between 0.f and 100.f.
+  The volume is clamped between 0.f and 100.f.  
+  If the name is "master" it change the master mixer volume.
 
 ### Usage
 
