@@ -111,7 +111,7 @@
    void [removeChannel]() (class Channel& channel);
     - Remove a channel from the active channel List.
 
-   std::variant<std::reference_wrapper<const XAUDIO2FX_REVERB_PARAMETERS>, std::reference_wrapper<const XAUDIO2FX_REVERB_I3DL2_PARAMETERS>>& [getReverb]() ();
+   std::variant<std::reference_wrapper< const XAUDIO2FX_REVERB_PARAMETERS>, std::reference_wrapper< const XAUDIO2FX_REVERB_I3DL2_PARAMETERS>>& [getReverb]() ();
     - Get reverb parameters.
 
    std::shared_ptr< FileProcessing> [getFileProcessing]() ();
