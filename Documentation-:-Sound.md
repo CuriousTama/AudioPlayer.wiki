@@ -44,7 +44,7 @@
    void [setLooping]() (bool loop);
     - Set if the sound replay a the end of it.
 
-   bool isLooping() const;
+   bool [isLooping]() () const;
     - Give if the sound loop.
 
    void [setSpeed]() (float speed);
