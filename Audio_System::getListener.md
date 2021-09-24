@@ -17,6 +17,6 @@ X3DAUDIO_LISTENER& getListener();
 ### Usage
 
 ```c++
-X3DAUDIO_LISTENER& listener = X3DAUDIO_LISTENER();
+X3DAUDIO_LISTENER& listener = Audio_System::getListener();
 ...
 ```
