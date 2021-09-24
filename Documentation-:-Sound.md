@@ -120,7 +120,7 @@
    X3DAUDIO_EMITTER& [getEmitter]() ();
     - Get X3DAUDIO_EMITTER struct.
 
-   std::vector<std::reference_wrapper<class Channel>> [getActiveChannelPtrs]() ();
+   std::vector<std::reference_wrapper< class Channel>> [getActiveChannelPtrs]() ();
     - Get the list of channels use by this sound.
 
    std::mutex& [channelList_mutex]() ();
