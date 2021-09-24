@@ -17,7 +17,7 @@ bool is3D () const;
 
 ```c++
 Sound sfx;
-if (sfx.is3D) {
+if (sfx.is3D()) {
 ...
 }
 ```
