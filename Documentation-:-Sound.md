@@ -14,89 +14,89 @@
    [~Sound]() ();
     - Destructor.
 
-   bool [loadFromFile]() (const std::filesystem::path);
+   bool [loadFromFile](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::loadFromFile) (const std::filesystem::path);
     - Load a sound file.
 
-   void [play]() ();
+   void [play](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::play) ();
     - Play the file loaded.
 
-   void [resume]() ();
+   void [resume](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::resume) ();
     - Resume paused instances of this sound.
 
-   void [pause]() ();
+   void [pause](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::pause) ();
     - Pause all instances of this sound.
 
-   void [stop]() ();
+   void [stop](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::stop) ();
     - Stop all instances of this sound.
 
-   void [setMixer]() (std::string);
+   void [setMixer](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setMixer) (std::string);
     - Change Mixer output.
 
-   std::string [getMixer]() () const;
+   std::string [getMixer](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getMixer) () const;
     - Give the Mixer name.
 
-   void [setVolume]() (float volume);
+   void [setVolume](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setVolume) (float volume);
     - Set sound volume.
 
-   float [getVolume]() () const;
+   float [getVolume](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getVolume) () const;
     - Give the sound volume.
 
-   void [setLooping]() (bool loop);
+   void [setLooping](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setLooping) (bool loop);
     - Set if the sound replay a the end of it.
 
-   bool [isLooping]() () const;
+   bool [isLooping](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::isLooping) () const;
     - Give if the sound loop.
 
-   void [setSpeed]() (float speed);
+   void [setSpeed](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setSpeed) (float speed);
     - Set the sound speed.
 
-   float [getSpeed]() () const;
+   float [getSpeed](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getSpeed) () const;
     - Give the sound speed.
 
-   double [getAudioDuration]() ();
+   double [getAudioDuration](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getAudioDuration) ();
     - Give the sound duration.
 
-   double [getAudioTime]() ();
+   double [getAudioTime](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getAudioTime) ();
     - Give the sound current time.
 
    template <class _Rep, class _Period>
-   void [setAudioTime]() (const std::chrono::duration<_Rep, _Period>& _Rel_time)
+   void [setAudioTime](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setAudioTime) (const std::chrono::duration<_Rep, _Period>& _Rel_time)
     - Set the sound time position to given time.
 
-   bool [isLinked]() () const;
+   bool [isLinked](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::islinked) () const;
     - Give if a file is linked(Loaded).
 
-   Sound::Statut [getStatut]() ();
+   Sound::Statut [getStatut](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getStatut) ();
     - Give the sound statut.
 
-   void [setPosition]() (float x, float y, float z);
-   void [setPosition]() (X3DAUDIO_VECTOR pos);
+   void [setPosition](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setPosition) (float x, float y, float z);
+   void [setPosition](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setPosition) (X3DAUDIO_VECTOR pos);
     - Set 3D position.
 
-   void [movePosition]() (float x, float y, float z);
-   void [movePosition]() (X3DAUDIO_VECTOR pos);
+   void [movePosition](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::movePosition) (float x, float y, float z);
+   void [movePosition](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::movePosition) (X3DAUDIO_VECTOR pos);
     - Move 3D position.
 
-   T [getPosition]() ();
+   T [getPosition](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getPosition) ();
     - Give the emitter position, x, y, z.
 
-   bool [is3D]() () const;
+   bool [is3D](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::is3D) () const;
     - Give if the 3D calcule is activated.
 
-   void [enable3D]() (bool b);
+   void [enable3D](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::enable3D) (bool b);
     - Enable 3D position.
 
-   void [setMaxDistance]() (float distance);
+   void [setMaxDistance](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setMaxDistance) (float distance);
     - Set the max hearing distance.
 
-   float [getMaxDistance]() () const;
+   float [getMaxDistance](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getMaxDistance) () const;
     - Give the max hearing distance.
 
-   void [setReverb]() (const XAUDIO2FX_REVERB_I3DL2_PARAMETERS& rev);
-   void [setReverb]() (const XAUDIO2FX_REVERB_PARAMETERS& rev);
+   void [setReverb](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setReverb) (const XAUDIO2FX_REVERB_I3DL2_PARAMETERS& rev);
+   void [setReverb](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::setReverb) (const XAUDIO2FX_REVERB_PARAMETERS& rev);
     - Set new reverb parameters.
 
-   X3DAUDIO_DSP_SETTINGS& [getDSPInfos]() () const;
+   X3DAUDIO_DSP_SETTINGS& [getDSPInfos](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getDSPInfos) () const;
     - Get dsp information.
 </pre></big></div>
 
@@ -105,27 +105,27 @@
 
 <div><big><pre>
 
-   void [addChannel]() (class Channel& channel);
+   void [addChannel](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::addChannel) (class Channel& channel);
     - Add a channel to the active channel List.
 
-   void [removeChannel]() (class Channel& channel);
+   void [removeChannel](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::removeChannel) (class Channel& channel);
     - Remove a channel from the active channel List.
 
-   std::variant<std::reference_wrapper< const XAUDIO2FX_REVERB_PARAMETERS>, std::reference_wrapper< const XAUDIO2FX_REVERB_I3DL2_PARAMETERS>>& [getReverb]() ();
+   std::variant<std::reference_wrapper< const XAUDIO2FX_REVERB_PARAMETERS>, std::reference_wrapper< const XAUDIO2FX_REVERB_I3DL2_PARAMETERS>>& [getReverb](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getReverb) ();
     - Get reverb parameters.
 
-   std::shared_ptr< FileProcessing> [getFileProcessing]() ();
+   std::shared_ptr< FileProcessing> [getFileProcessing](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getFileProcessing) ();
     - Get FileProcessing class.
 
-   X3DAUDIO_EMITTER& [getEmitter]() ();
+   X3DAUDIO_EMITTER& [getEmitter](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getEmitter) ();
     - Get X3DAUDIO_EMITTER struct.
 
-   std::vector<std::reference_wrapper< class Channel>> [getActiveChannelPtrs]() ();
+   std::vector<std::reference_wrapper< class Channel>> [getActiveChannelPtrs](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getActiveChannelPtrs) ();
     - Get the list of channels use by this sound.
 
-   std::mutex& [channelList_mutex]() ();
+   std::mutex& [channelList_mutex](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::channelList_mutex) ();
     - Get mutex for getActiveChannelPtrs.
 
-   X3DAUDIO_DSP_SETTINGS& [getDSPInfos]() ();
+   X3DAUDIO_DSP_SETTINGS& [getDSPInfos](https://github.com/Tama-sama/AudioPlayer/wiki/Sound::getDSPInfos) ();
     - Get dsp information.
 </pre></big></div>
