@@ -11,7 +11,7 @@ void stop ();
   None.
 
 ### Notes
-  Stop delete instances.  
+  Stop function delete instances.  
 
 ### Usage
 
