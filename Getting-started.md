@@ -7,7 +7,7 @@ int main()
   Audio_System audioSystem;
 
   // instantiate a sound class and load file sfx1.wav
-  Sound sfx("../Sound/sfx1.wav")
+  Sound sfx("../Sound/sfx1.wav");
 
   // play it
   sfx.play();
