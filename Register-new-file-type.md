@@ -9,5 +9,5 @@ class FileProcessing_YOUREXTENSION : public FileProcessing
 Then register it to the audio system : 
 ```c++
 Audio_System* audioSystem = Audio_System::getExistingInstance();
-audioSystem->getFileFactory().registerExtention<FileProcessing_YOUREXTENSION >(".YOUREXTENSION");
+audioSystem->getFileFactory().registerExtension<FileProcessing_YOUREXTENSION >(".YOUREXTENSION");
 ```
