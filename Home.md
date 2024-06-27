@@ -3,8 +3,8 @@ In this wiki you can find tutorials
 
 - [Getting Started](https://github.com/CuriousTama/AudioPlayer/wiki/Getting-started)
 - [3D sound](https://github.com/CuriousTama/AudioPlayer/wiki/3D-sound)
-
-(Wip)
+- Submixer (Todo)
+- Add new file type (Todo)
 
 
 
