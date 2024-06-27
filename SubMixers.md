@@ -1,3 +1,4 @@
+Here we will create a new submixer and apply it to a sound.
 ```c++
 Audio_System* audioSystem = Audio_System::getExistingInstance();
 audioSystem->addSubMixer("CustomSubMixer");
