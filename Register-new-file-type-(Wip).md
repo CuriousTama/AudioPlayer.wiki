@@ -1,0 +1,11 @@
+First create your reading logic (See FileProcessing_WAV, FileProcessing_OGG, FileProcessing_MP3 for references) 👍 
+```c++
+class FileProcessing_YOUREXTENTION : public FileProcessing
+{
+  ...
+};
+```
+
+Then register it to the audio system : 
+```c++
+```
