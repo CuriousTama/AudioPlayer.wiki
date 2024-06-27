@@ -1,1 +1,0 @@
-[Getting started](https://github.com/Tama-sama/AudioPlayer/wiki/Tutorials-:-Getting-started)
