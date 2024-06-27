@@ -1,4 +1,4 @@
-First create your reading logic (See FileProcessing_WAV, FileProcessing_OGG, FileProcessing_MP3 for references) 👍 
+First create your reading logic (See FileProcessing_WAV, FileProcessing_OGG, FileProcessing_MP3 for references)
 ```c++
 class FileProcessing_YOUREXTENTION : public FileProcessing
 {
@@ -8,4 +8,5 @@ class FileProcessing_YOUREXTENTION : public FileProcessing
 
 Then register it to the audio system : 
 ```c++
+Audio_System* audioSystem = Audio_System::getExistingInstance();
 ```
