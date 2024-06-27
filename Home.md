@@ -1,7 +1,9 @@
 ## Welcome 
 In this wiki you can find tutorials
 
-- [Tutorials](https://github.com/Tama-sama/AudioPlayer/wiki/Tutorials)
+- [Getting Started](https://github.com/CuriousTama/AudioPlayer/wiki/Getting-started)
+
+(Wip)
 
 
 
